@@ -1,0 +1,7 @@
+.DS_Store
+.idea/
+.ipynb_checkpoints/
+Archive/
+env/
+data/output/
+data/Text.db
